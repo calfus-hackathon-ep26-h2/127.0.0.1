@@ -1,12 +1,12 @@
 name: Tell Erwin what to teach next
-description: Suggest a topic you'd like to play as a Graspin quest.
+description: Suggest a topic you'd like to play as a Graspin game.
 title: "Topic: "
 body:
   - type: input
     id: topic
     attributes:
       label: Topic
-      description: What should the quest teach?
+      description: What should the game teach?
       placeholder: e.g. Why retries can take a whole service down
     validations:
       required: true
