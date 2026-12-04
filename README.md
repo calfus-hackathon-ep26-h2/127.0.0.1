@@ -106,7 +106,6 @@ In the full game, you decide what goes in the handoff next.
 - 🛡️ **Progress you can't fake:** a badge comes only from passing a final challenge that's checked on our side, never by skipping ahead.
 - 😈 **Cheat the tutor:** four tutors, each harder to fool. You might fool one. None of them can issue a certificate.
 - 🎙️ **Talk to Erwin:** say "open The Missing 500" and play hands-free, or ask for a new game out loud.
-- 💻 **Play from your Mac's notch:** pair it in one click, and your game sits right under the camera.
 - 🌍 **Your world:** a neon city crew, a 2 AM night shift, a noir case file or a failing ship in deep space. Same lessons, different night.
 
 ## 📚 Nine games to start
